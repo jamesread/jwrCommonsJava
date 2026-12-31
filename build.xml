@@ -19,7 +19,7 @@
 
 	    
 	<target name = "make-release" depends = "clean, framework"> 
-		<javac srcdir = "src/" destdir = "bin/" debug = "true">
+		<javac srcdir = "src/main/java/" destdir = "bin/" debug = "true" release = "21">
 			<exclude name = "src/unitTests/Types.java" /> 	
 		</javac>   
 		
@@ -36,7 +36,7 @@
 		<delete dir="docs/javadoc/" failonerror="false" />
 		<mkdir dir = "docs/javadoc" />
 		
-		<javadoc sourcepath="src/" packagenames="jwrCommonsJava" nonavbar="false" notree="true" noindex="true" nohelp="true" destdir="docs/javadoc" />
+		<javadoc sourcepath="src/main/java/" packagenames="jwrCommonsJava" nonavbar="false" notree="true" noindex="true" nohelp="true" destdir="docs/javadoc" />
 		<zip basedir="docs/javadoc/" destfile="docs/javadoc.zip" />
 		 
 		<delete dir="docs/javadoc/" failonerror="false" />   
