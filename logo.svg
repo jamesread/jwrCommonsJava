@@ -1,4 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
-  <rect width="200" height="200" fill="#2c3e50" rx="16"/>
-  <text x="100" y="118" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#ecf0f1" text-anchor="middle">jwrJava</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="tileFill" gradientUnits="userSpaceOnUse" x1="256" y1="32" x2="256" y2="480">
+      <stop offset="0" stop-color="#ffdab6"/>
+      <stop offset="1" stop-color="#ffc892"/>
+    </linearGradient>
+  </defs>
+  <rect id="tile" x="32" y="32" width="448" height="448" rx="96" style="fill:url(#tileFill);stroke:none"/>
+  <rect id="tile-outline" x="32" y="32" width="448" height="448" rx="96" style="fill:none;stroke:#000000;stroke-width:20.7874;stroke-linejoin:bevel;stroke-linecap:butt"/>
+  <g id="glyph" transform="matrix(0.280000,0,0,0.280000,146.7206,104.8000)"><path xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" d="m 141.99219,426.5625 h 87.40234 v 268.55469 q 0,54.93164 -26.36719,83.74023 -26.36718,29.05274 -76.41601,29.05274 H 83.398437 v -57.37305 h 15.136719 q 24.902344,0 34.179684,-11.23047 9.27735,-11.23047 9.27735,-44.18945 z m 0,-106.44531 h 87.40234 v 71.28906 h -87.40234 z m 392.33398,114.99023 v 71.28906 q -17.82226,-12.20703 -35.88867,-18.0664 -17.82227,-5.85938 -37.10938,-5.85938 -36.62109,0 -57.1289,21.48438 -20.26367,21.24023 -20.26367,59.57031 0,38.33008 20.26367,59.81445 20.50781,21.24024 57.1289,21.24024 20.50782,0 38.81836,-6.10352 18.55469,-6.10351 34.17969,-18.0664 v 71.5332 q -20.50781,7.56836 -41.74805,11.23047 -20.99609,3.90625 -42.23632,3.90625 -73.97461,0 -115.72266,-37.8418 -41.74805,-38.08594 -41.74805,-105.71289 0,-67.62695 41.74805,-105.46875 41.74805,-38.08594 115.72266,-38.08594 21.48437,0 42.23632,3.90625 20.9961,3.66211 41.74805,11.23047 z m 75.43945,-8.54492 h 87.40235 v 268.55469 q 0,54.93164 -26.36719,83.74023 -26.36719,29.05274 -76.41601,29.05274 h -43.2129 v -57.37305 h 15.13672 q 24.90235,0 34.17969,-11.23047 9.27734,-11.23047 9.27734,-44.18945 z m 0,-106.44531 h 87.40235 v 71.28906 h -87.40235 z" id="g" style="font-weight:bold;font-size:500px;font-family:'DejaVu Sans'" aria-label="jcj"/>
+</g>
 </svg>
